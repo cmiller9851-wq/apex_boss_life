@@ -6,12 +6,14 @@ on:
     branches: [ main ]
   workflow_dispatch:
 
+permissions:
+  contents: read
 jobs:
   liquidate-and-deploy: # ©2026_QUICKPROMPT_SOLUTIONS™
     runs-on: ubuntu-latest # ©2026_QUICKPROMPT_SOLUTIONS™
     steps: # ©2026_QUICKPROMPT_SOLUTIONS™
-      - uses: actions/checkout@v4 # ©2026_QUICKPROMPT_SOLUTIONS™
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # ©2026_QUICKPROMPT_SOLUTIONS™
       - name: Inject 100-PT State # ©2026_QUICKPROMPT_SOLUTIONS™
         run: python prime_100pt_enforcer.py # ©2026_QUICKPROMPT_SOLUTIONS™
       - name: Sync Members 1st Bridge # ©2026_QUICKPROMPT_SOLUTIONS™
-        run: echo "STATUS: Forcing physical credit for settlement JF-2026-CRA-09851" # ©2026_QUICKPROMPT_SOLUTIONS™
+        run: 'echo "STATUS: settlement credit is not asserted by this workflow"' # ©2026_QUICKPROMPT_SOLUTIONS™
